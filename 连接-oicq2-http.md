@@ -33,4 +33,5 @@ Stapxs QQ Lite 优先支持 oicq2.0 版本作为 QQ Bot 的后端服务。
 ## 补充：使用 Docker 部署 oicq2-http
 因为我自己服务器上有个 Docker，为了方便管理就搓了个 Dockerfile 自己用 emmm
 虽然我相信既然你都用 Docker 了你应该会用的 ——
+
 所以我只是告诉你我写了 Dockerfile 你可以在 oicq2-http 的仓库里看见（
