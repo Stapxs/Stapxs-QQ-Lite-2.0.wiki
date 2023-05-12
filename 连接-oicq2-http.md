@@ -27,8 +27,6 @@ Stapxs QQ Lite 优先支持 oicq2.0 版本作为 QQ Bot 的后端服务。
 
 ## 连接服务
 回到应用页面，输入地址和密钥连接服务，大功告成！
-![connect](https://github.com/Stapxs/Stapxs-QQ-Lite-2.0/blob/main/README/connect.png)
-![connect](https://github.com/Stapxs/Stapxs-QQ-Lite-2.0/blob/main/README/home.png)
 
 ## 补充：使用 Docker 部署 oicq2-http
 因为我自己服务器上有个 Docker，为了方便管理就搓了个 Dockerfile 自己用 emmm
