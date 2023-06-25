@@ -1,6 +1,7 @@
-Stapxs QQ Lite 优先支持 oicq2.0 版本作为 QQ Bot 的后端服务。
+Stapxs QQ Lite 优先支持 oicq2.0（包括其他基于 oicq2.0 的例如 icqq） 版本作为 QQ Bot 的后端服务。
 
 由于 oicq2.0 暂时没有 http 服务后端程序，我委托了另一位帮助制作了 oicq2-http 的修改版本，非常感谢他（超大声），你可以在 [这个仓库](https://github.com/Tim-Paik/oicq-http2) 下载它。（别忘了顺手给个 ⭐）
+如果你想更换其他基于 oicq2.0 的 bot，请参见 oicq2-http 中的置顶 issue。
 
 ## 准备工作
 
